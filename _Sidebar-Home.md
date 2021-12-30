@@ -4,6 +4,7 @@
   - [Team Rule](https://github.com/codestates/underTheSea/wiki/Team-Rule)
 - Plan
   - [Requirements](https://github.com/codestates/underTheSea/wiki/Requirements)
+  - [UserFlow](https://github.com/codestates/underTheSea/wiki/UserFlow)
   - [DB Schema](https://github.com/codestates/underTheSea/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/underTheSea/wiki/Wireframe)
   - [Prototype](https://github.com/codestates/underTheSea/wiki/Prototype)
