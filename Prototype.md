@@ -26,6 +26,7 @@
 
    </div>
    </details>
+
    <details>
    <summary><b>해수어가이드</b></summary>
    <div markdown="1">
@@ -34,6 +35,7 @@
 
    </div>
    </details>
+
    <details>
    <summary><b>담수어가이드</b></summary>
    <div markdown="1">
