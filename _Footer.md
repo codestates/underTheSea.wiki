@@ -1,1 +1,1 @@
-![](https://discord.com/channels/924937469370200084/924937469370200086/925955711740043295)
+[README.md](https://github.com/codestates/underTheSea#readme)
