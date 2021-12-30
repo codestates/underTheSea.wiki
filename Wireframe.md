@@ -1,1 +1,1 @@
-wireframe
+![이미지](https://cdn.discordapp.com/attachments/924937469370200086/925955711647772712/wireframe.jpeg)
