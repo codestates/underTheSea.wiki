@@ -17,33 +17,31 @@
 
 <details>
 <summary><b>Guide</b></summary>
+   <details>
+   <summary><b>가이드페이지</b></summary>
+   <div markdown="1">
 
+   ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003271867432980/2021-12-30_3.16.48.png)
 
-<details>
-<summary><b>가이드페이지</b></summary>
-<div markdown="1">
+   </div>
+   </details>
+   <details>
+   <summary><b>해수어가이드</b></summary>
+   <div markdown="1">
 
-![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003271867432980/2021-12-30_3.16.48.png)
+   ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003272588877864/2021-12-30_3.16.57.png)
 
-</div>
-</details>
-<details>
-<summary><b>해수어가이드</b></summary>
-<div markdown="1">
+   </div>
+   </details>
+   <details>
+   <summary><b>담수어가이드</b></summary>
+   <div markdown="1">
 
-![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003272588877864/2021-12-30_3.16.57.png)
+   ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003273163501629/2021-12-30_3.17.06.png)
 
-</div>
-</details>
-<details>
-<summary><b>담수어가이드</b></summary>
-<div markdown="1">
-
-![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003273163501629/2021-12-30_3.17.06.png)
-
-</div>
-</details>
-</details>
+   </div>
+   </details>
+   </details>
 <details>
 <summary><b>Tips</b></summary>
 
