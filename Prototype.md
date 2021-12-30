@@ -17,6 +17,7 @@
 
 <details>
 <summary><b>Guide</b></summary>
+
    <details>
    <summary><b>가이드페이지</b></summary>
    <div markdown="1">
@@ -41,7 +42,8 @@
 
    </div>
    </details>
-   </details>
+
+</details>
 <details>
 <summary><b>Tips</b></summary>
 
