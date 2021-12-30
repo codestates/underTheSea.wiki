@@ -1,12 +1,12 @@
-- [홈](https://github.com/codestates/underTheSea/wiki)
-- 팀
+- [Home](https://github.com/codestates/underTheSea/wiki)
+- Team
   - [Worklog](https://github.com/codestates/underTheSea/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/underTheSea/wiki/Team-Rule)
-- 기획
+- Plan
   - [Requirements](https://github.com/codestates/underTheSea/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/underTheSea/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/underTheSea/wiki/Wireframe)
   - [Prototype](https://github.com/codestates/underTheSea/wiki/Prototype)
   - [Architecture Diagram](https://github.com/codestates/underTheSea/wiki/Architecture-Diagram)
   - [API Document](https://github.com/codestates/underTheSea/wiki/API)
-- [기술 레퍼런스](https://github.com/codestates/underTheSea/wiki/Reference)
+- [Tech Refence](https://github.com/codestates/underTheSea/wiki/Reference)
