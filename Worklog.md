@@ -2,10 +2,9 @@
 <details>
 <summary><b>김웅진</b></summary>
 <div markdown="1">       
-
-   - **Position**: Back-end
-   - **Stack**: Node.js, express, sequelize, MySQL, AWS EC2, AWS RDS, AWS S3, AWS codepipeline
-   - **Contributions**
+- **Position**: Back-end
+- **Stack**: Node.js, express, sequelize, MySQL, AWS EC2, AWS RDS, AWS S3, AWS codepipeline
+- **Contributions**
    
 </div>
 </details>
