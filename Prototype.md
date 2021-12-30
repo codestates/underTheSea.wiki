@@ -6,14 +6,10 @@
 
 
 <details><summary><b>Guide</b></summary><div markdown="1"><DL>
-   
-   <DD><details><summary><b>가이드 페이지</b></summary><div markdown="1">
-       
-   ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003271867432980/2021-12-30_3.16.48.png)
-   
-   </div></details>
 
-   <details><summary><b>해수어 가이드</b></summary><div markdown="1">
+ ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003271867432980/2021-12-30_3.16.48.png)
+
+   <DD><details><summary><b>해수어 가이드</b></summary><div markdown="1">
 
    ![메인페이지](https://cdn.discordapp.com/attachments/924937469370200086/926003272588877864/2021-12-30_3.16.57.png)
 
