@@ -26,7 +26,7 @@
 <div markdown="1">       
 
 - **Position**: Front-end
-- **Stack**: React, JS, styled-component, CSS, HTML, axios
+- **Stack**: React, JS, styled-component, CSS, HTML, axios, GreenSock, moment.js
 - **Contributions**
 
 </div>
@@ -37,7 +37,7 @@
 <div markdown="1">       
 
 - **Position**: Front-end, leader
-- **Stack**: React, JS, styled-component, CSS, HTML, axios
+- **Stack**: React, JS, styled-component, CSS, HTML, axios, GreenSock, moment.js
 - **Contributions**
 
   
