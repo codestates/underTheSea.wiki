@@ -1,7 +1,7 @@
 
 
 ## LOGO
-![로고](https://cdn.discordapp.com/attachments/921036051819134996/926080243805089822/KakaoTalk_Photo_2021-12-30-20-51-40.png)
+![로고](https://cdn.discordapp.com/attachments/924937469370200089/935131806842372196/-022.png)
  
  UnderTheSea는 커뮤니티 활동은 부담스럽고 관상어에 관한 정보를 얻고 싶어하는 사람들을 위한 서비스입니다.
  </br>평소 키우고 싶었던 관상어를 찾아 검색해보고 간단한 사육정보를 확인할 수 있습니다.
@@ -19,7 +19,7 @@
 ## 사용한 기술 스택
 
 
- ![사용스택](https://cdn.discordapp.com/attachments/924937469370200086/925978946741370920/Web_App_Reference_Architecture_5.png)
+ ![사용스택](https://cdn.discordapp.com/attachments/924937469370200089/935135383732224050/2022-01-22_11.27.00.png)
 
 </br>
 </br>
